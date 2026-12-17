@@ -1,0 +1,31 @@
+# stages 0-4. more gets added as we go.
+
+# stage 0 - fetching lectures
+yt-dlp>=2024.1.1
+
+# stage 1 - speech to text
+faster-whisper>=1.0.3
+
+# stage 2 - slide detection
+opencv-python-headless>=4.9.0
+scikit-image>=0.22.0
+
+# stage 3 - embeddings + vector search
+sentence-transformers>=2.7.0
+faiss-cpu>=1.8.0
+
+# stage 4 - the answering LLM
+groq>=0.11.0
+python-dotenv>=1.0.0
+
+numpy>=1.24.0
+
+# stage 8 - web app
+streamlit>=1.33.0
+
+# hybrid retrieval + reranking
+rank-bm25>=0.2.2
+requests>=2.32.0
+
+# stage 10 - lecture slide PDFs
+pdfplumber>=0.11.0
